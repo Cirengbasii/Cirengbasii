@@ -1,30 +1,30 @@
-<div align="center">
+<div align="left">
 
-# Hi, I'm Arif 👋
+<a href="https://arifmakbar.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=1200&color=8B5CF6&vCenter=true&width=620&height=45&lines=hey%2C+i'm+arif.;building+jozmarket.com+%26+web+apps.;tinkering+with+c%2B%2B%2C+rust+%26+robotics.;fueled+by+single-origin+coffee." alt="Typing SVG" />
+</a>
 
-**Informatics Student • Founder at [JOZ Market](https://jozmarket.com)**
+Informatics undergrad who spends most of the day shipping web products, tuning robotics firmware in C++, and brewing manual coffee.
 
-Building scalable web applications, digital commerce platforms, and low-level tooling.
+<br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-arifmakbar.com-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=18181B)](https://arifmakbar.com)
-[![JozMarket](https://img.shields.io/badge/JozMarket-jozmarket.com-8B5CF6?style=for-the-badge&logo=shopify&logoColor=white&labelColor=18181B)](https://jozmarket.com)
+[![arifmakbar.com](https://img.shields.io/badge/web-arifmakbar.com-8B5CF6?style=flat-square&logo=vercel&logoColor=white&labelColor=18181B)](https://arifmakbar.com)
+[![jozmarket.com](https://img.shields.io/badge/project-jozmarket.com-8B5CF6?style=flat-square&logo=shopify&logoColor=white&labelColor=18181B)](https://jozmarket.com)
 
 </div>
 
-> *"Code is not just about making things work, but making them work well."*
+---
+
+### `~/about`
+
+- Running **[JOZ Market](https://jozmarket.com)** — digital marketplace & consignment platform, alongside occasional architecture & cloud work at **[ARRS Tech](https://arrstech.id)**.
+- Building a **C++ desktop diagnostic & PID tuning tool** for Arduino/ESP32 wheeled robots, while learning **Rust** on the side.
+- Mostly working across **Next.js / FastAPI full-stack apps**, **YOLO computer vision**, and **cloud automation workflows**.
+- Off the screen: hunting good single-origin pour-overs.
 
 ---
 
-### ⚡ About Me
-
-- 🚀 Founder & Builder of **[JOZ Market](https://jozmarket.com)** — an online consignment and digital marketplace platform, alongside technical consulting at **[ARRS Tech](https://arrstech.id)**.
-- 🛠️ Currently building a **C++ desktop diagnostic & PID tuning tool** for Arduino/ESP32 robotics, and exploring **Rust**.
-- 💻 Experienced in **full-stack web development**, **computer vision (YOLO)**, and **cloud deployment & automation workflows**.
-- ☕ Fueled by single-origin specialty coffee.
-
----
-
-### 🧰 Engineering Stack
+### `~/stack`
 
 <table>
   <tr>
@@ -63,13 +63,9 @@ Building scalable web applications, digital commerce platforms, and low-level to
   </tr>
 </table>
 
-<div align="center">
-  <sub>Full-Stack Web • Computer Vision (YOLO) • Digital Commerce • Systems Tooling • Cloud Deployment</sub>
-</div>
-
 ---
 
-### 📊 GitHub Stats
+### `~/stats`
 
 <div align="center">
 
