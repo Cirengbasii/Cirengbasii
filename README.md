@@ -19,7 +19,7 @@ Informatics undergrad who spends most of the day shipping web products, tuning r
 
 - Running **[JOZ Market](https://jozmarket.com)** — digital marketplace & consignment platform, alongside occasional architecture & cloud work at **[ARRS Tech](https://arrstech.id)**.
 - Building a **C++ desktop diagnostic & PID tuning tool** for Arduino/ESP32 wheeled robots, while learning **Rust** on the side.
-- Mostly working across **Next.js / FastAPI full-stack apps**, **YOLO computer vision**, and **cloud automation workflows**.
+- Mostly working across **Next.js / FastAPI full-stack apps**, **YOLO computer vision**, and **agentic AI & cloud automation workflows**.
 - Off the screen: hunting good single-origin pour-overs.
 
 ---
@@ -61,18 +61,8 @@ Informatics undergrad who spends most of the day shipping web products, tuning r
       <sub>CMake - Vite - VS Code - Git - Automation</sub>
     </td>
   </tr>
-</table>
-
----
-
-### `~/stats`
-
-<div align="center">
-
-<img height="165" src="https://streak-stats.demolab.com/?user=Cirengbasii&background=09090B&border=27272A&stroke=27272A&ring=8B5CF6&fire=8B5CF6&currStreakNum=E4E4E7&sideNums=E4E4E7&currStreakLabel=8B5CF6&sideLabels=A1A1AA&dates=71717A" />
-
-<br />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Cirengbasii&bg_color=09090B&color=E4E4E7&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=false&custom_title=Contribution%20Graph" />
-
-</div>
+  <tr>
+    <td align="center" colspan="3">
+      <sub><b>AI & AGENTIC ENGINEERING</b></sub><br /><br />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,githubcopilot,cursor&theme=dark" alt="AI IDEs & Models" /><br />
+      <img src="
