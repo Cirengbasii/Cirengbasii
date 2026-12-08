@@ -68,7 +68,7 @@ Informatics undergrad who spends most of the day shipping web products, tuning r
       <img src="cursor.png" width="40" height="40" alt="Cursor" />&nbsp;
       <img src="agy.png" width="40" height="40" alt="Antigravity" />&nbsp;
       <img src="deepseek.png" width="40" height="40" alt="DeepSeek" />&nbsp;
-      <img src="hermes.png" width="40" height="40" alt="Hermes Agent" />&nbsp;
+      <img src="hermess.png" width="40" height="40" alt="Hermes Agent" />&nbsp;
       <img src="openclaw.png" width="40" height="40" alt="OpenClaw" />&nbsp;
       <img src="9router.png" width="40" height="40" alt="9router" /><br /><br />
       <sub>ChatGPT · GitHub Copilot · Cursor · Antigravity · DeepSeek · Hermes Agent · OpenClaw · 9router</sub>
