@@ -2,12 +2,11 @@
 
 # Hi, I'm Arif 👋
 
-**Informatics Student • Co-Founder & Solution Architect at [ARRS Tech](https://arrstech.id)**
+**Informatics Student • Founder at [JOZ Market](https://jozmarket.com)**
 
-Building scalable web applications, business intelligence systems, and low-level tooling.
+Building scalable web applications, digital commerce platforms, and low-level tooling.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-arifmakbar.com-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=18181B)](https://arifmakbar.com)
-[![ARRS Tech](https://img.shields.io/badge/ARRS_Tech-arrstech.id-8B5CF6?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=18181B)](https://arrstech.id)
 [![JozMarket](https://img.shields.io/badge/JozMarket-jozmarket.com-8B5CF6?style=for-the-badge&logo=shopify&logoColor=white&labelColor=18181B)](https://jozmarket.com)
 
 </div>
@@ -16,9 +15,9 @@ Building scalable web applications, business intelligence systems, and low-level
 
 ### ⚡ About Me
 
-- 🔭 Co-founding **[ARRS Tech](https://arrstech.id)** — handling system architecture, client solutions, and BI workflows.
+- 🚀 Founder & Builder of **[JOZ Market](https://jozmarket.com)** — an online consignment and digital marketplace platform, alongside technical consulting at **[ARRS Tech](https://arrstech.id)**.
 - 🛠️ Currently building a **C++ desktop diagnostic & PID tuning tool** for Arduino/ESP32 robotics, and exploring **Rust**.
-- 💻 Experienced in full-stack web development, computer vision (YOLO), and Linux server infrastructure.
+- 💻 Experienced in **full-stack web development**, **computer vision (YOLO)**, and **cloud deployment & automation workflows**.
 - ☕ Fueled by single-origin specialty coffee.
 
 ---
@@ -45,6 +44,7 @@ Building scalable web applications, business intelligence systems, and low-level
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=8B5CF6)
 ![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=8B5CF6)
 ![Prisma](https://img.shields.io/badge/Prisma-18181B?style=flat-square&logo=prisma&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-18181B?style=flat-square&logo=amazonwebservices&logoColor=8B5CF6)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-18181B?style=flat-square&logo=ubuntu&logoColor=8B5CF6)
 ![Vercel](https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-18181B?style=flat-square&logo=cloudflare&logoColor=8B5CF6)
