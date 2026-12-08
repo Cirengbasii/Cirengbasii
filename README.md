@@ -61,13 +61,14 @@ Informatics undergrad who spends most of the day shipping web products, tuning r
       <sub>CMake - Vite - VS Code - Git - Automation</sub>
     </td>
   </tr>
-  <tr>
+ <tr>
     <td align="center" colspan="3">
       <sub><b>AI TOOLS & AGENTS</b></sub><br /><br />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,githubcopilot,cursor&theme=dark" alt="AI IDEs & Models" /><br />
-      <img src="https://img.shields.io/badge/Antigravity-18181B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCNUNGNiI+PHBhdGggZD0iTTEyIDJMMyAyMGg0LjJsNC44LTkuOEwxNi44IDIwSDIxTDEyIDJ6bTAgMTNhMiAyIDAgMTAwIDQgMiAyIDAgMDAwLTR6Ii8+PC9zdmc+" alt="Antigravity" />
-      <img src="https://img.shields.io/badge/Hermes_Agent-18181B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCNUNGNiI+PHBhdGggZD0iTTEzIDJMNCAxNGg3bC0xIDggOS0xMmgtN2wxLTh6Ii8+PC9zdmc+" alt="Hermes Agent" />
-      <img src="https://img.shields.io/badge/9router-18181B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzhCNUNGNiI+PHBhdGggZD0iTTY 3a3 3 0 100 6 3 3 0 000-6zm12 0a3 3 0 100 6 3 3 0 000-6zM6 15a3 3 0 100 6 3 3 0 000-6zm12 0a3 3 0 100 6 3 3 0 000-6zM8 6h8v2H8V6zm-1 3h2v6H7V9zm8 0h2v6h-2V9zm-7 7h8v2H8v-2zIi8+PC9zdmc+" alt="9router" /><br /><br />
-      <sub>ChatGPT - GitHub Copilot - Cursor - Antigravity - Hermes Agent - 9router</sub>
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,githubcopilot&theme=dark" height="48" alt="ChatGPT & GitHub Copilot" />
+      <img src="cursor.png" height="48" alt="Cursor" />
+      <img src="agy.png" height="48" alt="Antigravity" />
+      <img src="deepseek.png" height="48" alt="DeepSeek" />
+      <img src="9router.png" height="48" alt="9router" /><br /><br />
+      <sub>ChatGPT - GitHub Copilot - Cursor - Antigravity - DeepSeek - 9router</sub>
     </td>
   </tr>
