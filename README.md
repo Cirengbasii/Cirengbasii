@@ -38,17 +38,6 @@ Hi, I'm **Arif** — a developer who enjoys exploring everything from web apps a
   <img src="https://go-skill-icons.vercel.app/api/icons?i=python,typescript,javascript,rust,cpp,kotlin,golang,react,nextjs,tailwindcss,django,flask,pytorch,opencv,jupyter,mysql,postgresql,supabase,mongodb,docker,postman,aws,vercel,cloudflare,ubuntu,vscode,git,github&perline=7" alt="Tech Stack" />
 </div>
 
----
-
-### 📊 Activity
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Cirengbasii&show_icons=true&theme=tokyonight&bg_color=0d1117&border_color=7c3aed&title_color=a855f7&icon_color=8b5cf6&hide_border=false" alt="GitHub Stats" />
-  <img height="165em" src="https://streak-stats.demolab.com?user=Cirengbasii&theme=tokyonight&background=0d1117&border_color=7c3aed&stroke=7c3aed&ring=a855f7&fire=c084fc&currStreakLabel=a855f7" alt="GitHub Streak" />
-</div>
-
----
-
 ### 💜 Lovely Partners
 
 <div align="center">
