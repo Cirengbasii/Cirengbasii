@@ -26,49 +26,52 @@ Informatics undergrad who spends most of the day shipping web products, tuning r
 
 ### `~/stack`
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <sub><b>LANGUAGES</b></sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,rust&theme=dark" alt="Languages" /><br /><br />
-      <sub>Python - TypeScript - JavaScript - C++ - Rust</sub>
+      <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,rust&theme=dark" height="40" alt="Languages" /><br /><br />
+      <sub>Python · TypeScript · JavaScript · C++ · Rust</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <sub><b>WEB & FRONTEND</b></sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,tailwind&theme=dark" alt="Web & Frontend" /><br /><br />
-      <sub>Next.js - React - Node.js - Express - Tailwind CSS</sub>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,tailwind&theme=dark" height="40" alt="Web & Frontend" /><br /><br />
+      <sub>Next.js · React · Node.js · Express · Tailwind CSS</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <sub><b>PYTHON & AI</b></sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=fastapi,flask,django,pytorch,opencv&theme=dark" alt="Python & AI" /><br /><br />
-      <sub>FastAPI - Flask - Django - PyTorch - OpenCV</sub>
+      <img src="https://skillicons.dev/icons?i=fastapi,flask,django,pytorch,opencv&theme=dark" height="40" alt="Python & AI" /><br /><br />
+      <sub>FastAPI · Flask · Django · PyTorch · OpenCV</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <sub><b>DATABASES & ORM</b></sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma&theme=dark" alt="Databases" /><br /><br />
-      <sub>PostgreSQL - MySQL - Prisma ORM</sub>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma&theme=dark" height="40" alt="Databases" /><br /><br />
+      <sub>PostgreSQL · MySQL · Prisma ORM</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <sub><b>CLOUD & INFRA</b></sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=aws,vercel,cloudflare,ubuntu&theme=dark" alt="Cloud & Infra" /><br /><br />
-      <sub>AWS - Vercel - Cloudflare - Ubuntu</sub>
+      <img src="https://skillicons.dev/icons?i=aws,vercel,cloudflare,ubuntu&theme=dark" height="40" alt="Cloud & Infra" /><br /><br />
+      <sub>AWS · Vercel · Cloudflare · Ubuntu</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <sub><b>SYSTEMS & WORKFLOW</b></sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=cmake,vite,vscode,git,github&theme=dark" alt="Systems & Workflow" /><br /><br />
-      <sub>CMake - Vite - VS Code - Git - Automation</sub>
+      <img src="https://skillicons.dev/icons?i=cmake,vite,vscode,git,github&theme=dark" height="40" alt="Systems & Workflow" /><br /><br />
+      <sub>CMake · Vite · VS Code · Git · Automation</sub>
     </td>
   </tr>
- <tr>
-    <td align="center" colspan="3">
+  <tr>
+    <td align="center" valign="top" colspan="3">
       <sub><b>AI TOOLS & AGENTS</b></sub><br /><br />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,githubcopilot&theme=dark" height="48" alt="ChatGPT & GitHub Copilot" />
-      <img src="cursor.png" height="48" alt="Cursor" />
-      <img src="agy.png" height="48" alt="Antigravity" />
-      <img src="deepseek.png" height="48" alt="DeepSeek" />
-      <img src="9router.png" height="48" alt="9router" /><br /><br />
-      <sub>ChatGPT - GitHub Copilot - Cursor - Antigravity - DeepSeek - 9router</sub>
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,githubcopilot&theme=dark" height="40" alt="ChatGPT & GitHub Copilot" />&nbsp;
+      <img src="cursor.png" width="40" height="40" alt="Cursor" />&nbsp;
+      <img src="agy.png" width="40" height="40" alt="Antigravity" />&nbsp;
+      <img src="deepseek.png" width="40" height="40" alt="DeepSeek" />&nbsp;
+      <img src="hermes.png" width="40" height="40" alt="Hermes Agent" />&nbsp;
+      <img src="openclaw.png" width="40" height="40" alt="OpenClaw" />&nbsp;
+      <img src="9router.png" width="40" height="40" alt="9router" /><br /><br />
+      <sub>ChatGPT · GitHub Copilot · Cursor · Antigravity · DeepSeek · Hermes Agent · OpenClaw · 9router</sub>
     </td>
   </tr>
+</table>
