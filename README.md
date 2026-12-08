@@ -1,130 +1,79 @@
-<!-- Header Banner (Purple Waving) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:7b2cbf,100:c77dff&height=220&section=header&text=Hi%20there!%20I'm%20Arif%20Muhammad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20|%20AI%20Enthusiast%20|%20Systems%20Builder&descAlignY=58&descSize=18" width="100%" />
-</div>
 
-<!-- Typing SVG -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Building+scalable+apps+%26+AI+workflows;Exploring+Systems+Programming+%26+ML;Powered+by+Coffee+%26+AI+Agents+%F0%9F%92%9C" alt="Typing SVG" />
+<!-- Header Banner (Tema Ungu) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:a855f7&height=190&section=header&text=Arif%20M.%20Akbar&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Building%20things%20with%20code%20%26%20AI&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+
+<!-- Typing Animation -->
+<a href="https://arifmakbar.com/" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=A855F7&center=true&vCenter=true&width=520&lines=Hey%2C+I'm+Arif+%F0%9F%91%8B;Software+Engineer+%26+AI+Enthusiast;Always+learning%2C+always+building.;Check+out+arifmakbar.com" alt="Typing SVG" />
+</a>
+
+<br />
+
+<!-- Quick Links -->
+<p>
+  <a href="https://arifmakbar.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-arifmakbar.com-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-</div>
-
----
-
-### 👾 About Me
-
-- 🔭 Currently working on **[Nama Project Kamu]**
-- 🌱 Exploring **AI Agents, Systems Programming, & Scalable Architectures**
-- 💬 Ask me about **Full-Stack Dev, Python, Rust, AI/CV, or DevOps**
-- ⚡ Fun fact: **Purple is the best color for coding at 2 AM.**
-
----
-
-### 🛠️ Tech Stack & Tools
-
-#### 💻 Programming Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-4C1D95?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-5B21B6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-6D28D9?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Rust-4C1D95?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/C++-5B21B6?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Kotlin-6D28D9?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Go-7C3AED?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-</p>
-
-#### 🎨 Frontend Development
-<p align="left">
-  <img src="https://img.shields.io/badge/React-5B21B6?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-4C1D95?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-6D28D9?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-#### ⚙️ Backend Development
-<p align="left">
-  <img src="https://img.shields.io/badge/Django-4C1D95?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Flask-5B21B6?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-</p>
-
-#### 🗄️ Databases
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-5B21B6?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-6D28D9?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
-
-#### 🧠 AI, Machine Learning & Computer Vision
-<p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-6D28D9?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/OpenCV-5B21B6?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Jupyter_Notebook-4C1D95?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
-</p>
-
-#### ☁️ Cloud, Hosting & OS
-<p align="left">
-  <img src="https://img.shields.io/badge/AWS-4C1D95?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Vercel-5B21B6?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Cloudflare-6D28D9?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Ubuntu-7C3AED?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-</p>
-
-#### 🧰 Dev Tools & Version Control
-<p align="left">
-  <img src="https://img.shields.io/badge/VS_Code-5B21B6?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Git-6D28D9?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
----
-
-### 🤖 AI Tools & Agents
-
-<p align="left">
-  <img src="https://img.shields.io/badge/ChatGPT-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-6D28D9?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Cursor-5B21B6?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/Antigravity-9333EA?style=for-the-badge&logo=sparkles&logoColor=white" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/Deepseek_Harness-7E22CE?style=for-the-badge&logo=probot&logoColor=white" alt="Deepseek Harness" />
-  <img src="https://img.shields.io/badge/Hermes_Agent-6B21A8?style=for-the-badge&logo=dependabot&logoColor=white" alt="Hermes Agent" />
-  <img src="https://img.shields.io/badge/OpenClaw-581C87?style=for-the-badge&logo=robotframework&logoColor=white" alt="OpenClaw" />
-  <img src="https://img.shields.io/badge/9Router-4C1D95?style=for-the-badge&logo=traefikproxy&logoColor=white" alt="9Router" />
-</p>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&title_color=c084fc&icon_color=a855f7&text_color=e2e8f0&bg_color=0f0720&border_color=6b21a8&hide_border=false" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_KAMU&layout=compact&title_color=c084fc&text_color=e2e8f0&bg_color=0f0720&border_color=6b21a8&hide_border=false" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=USERNAME_KAMU&background=0f0720&border=6b21a8&stroke=6b21a8&ring=a855f7&fire=c084fc&currStreakNum=ffffff&sideNums=e2e8f0&currStreakLabel=c084fc&sideLabels=a855f7&dates=94a3b8" alt="GitHub Streak" />
-</div>
-
----
-
-### 🌐 Connect With Me
-
-<div align="center">
+  <a href="https://github.com/USERNAME_KAMU" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Profile-4C1D95?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
   <a href="https://linkedin.com/in/USERNAME_KAMU" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://twitter.com/USERNAME_KAMU" target="_blank">
-    <img src="https://img.shields.io/badge/X_/_Twitter-5B21B6?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="mailto:emailkamu@example.com">
-    <img src="https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://websitekamu.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+</p>
+
 </div>
 
-<!-- Footer Banner -->
+---
+
+### 👋 About Me
+
+Hi, I'm **Arif** — a developer who enjoys exploring everything from web apps and backend systems to computer vision and AI agents. I like keeping things practical, shipping clean products, and tinkering with new tools along the way.
+
+- 🌐 Portfolio: **[arifmakbar.com](https://arifmakbar.com/)**
+- 🛠️ Currently building & experimenting with **AI Agents & Full-Stack Apps**
+- 💬 Open to collaborating on interesting open-source projects or just chatting about tech
+
+---
+
+### 🧰 Tools & Stack I Work With
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c77dff,50:7b2cbf,100:240046&height=120&section=footer" width="100%" />
+
+<!-- Tech Stack (Gabung jadi satu blok kotak rapi pakai Skill Icons) -->
+<a href="https://arifmakbar.com/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,rust,cpp,kotlin,go,react,nextjs,tailwind,django,flask,pytorch,opencv,mysql,postgres,aws,vercel,cloudflare,ubuntu,vscode,git,github&perline=8" alt="Tech Stack" />
+</a>
+
+<br /><br />
+
+<!-- AI Tools & Agents (Ikon kotak 48x48 agar seragam) -->
+<!-- Catatan: Untuk logo custom (Antigravity, Hermes Agent, OpenClaw, 9router), upload file PNG/SVG-nya ke folder /assets di repo profil kamu -->
+<p align="center">
+  <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/openai.png" width="44" height="44" alt="ChatGPT" title="ChatGPT" />&nbsp;
+  <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/githubcopilot.png" width="44" height="44" alt="GitHub Copilot" title="GitHub Copilot" />&nbsp;
+  <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/cursor.png" width="44" height="44" alt="Cursor" title="Cursor" />&nbsp;
+  <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/deepseek-color.png" width="44" height="44" alt="DeepSeek" title="DeepSeek" />&nbsp;
+  <img src="./assets/antigravity.png" width="44" height="44" alt="Antigravity" title="Antigravity" />&nbsp;
+  <img src="./assets/hermes-agent.png" width="44" height="44" alt="Hermes Agent" title="Hermes Agent" />&nbsp;
+  <img src="./assets/openclaw.png" width="44" height="44" alt="OpenClaw" title="OpenClaw" />&nbsp;
+  <img src="./assets/9router.png" width="44" height="44" alt="9router" title="9router" />
+</p>
+
+</div>
+
+---
+
+### 📊 Activity
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=a855f7&icon_color=c084fc&text_color=e2e8f0&border_color=6d28d9&hide_border=false" />
+  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME_KAMU&theme=tokyonight&background=0d1117&ring=a855f7&fire=c084fc&currStreakLabel=a855f7&border=6d28d9" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:a855f7&height=90&section=footer" width="100%" />
 </div>
