@@ -53,7 +53,7 @@ Hi, I'm **Arif** — a developer who enjoys exploring everything from web apps a
 
 <div align="center">
   <p><i>My daily AI co-pilots — always ready to brainstorm, debug, and ship faster together.</i></p>
-  <img src="./assets/ai-partners.png" alt="Lovely AI Partners" height="54" />
+  <img src="ai-partners_3.png" alt="Lovely AI Partners" height="54" />
 </div>
 
 <br/>
