@@ -55,7 +55,10 @@ Building scalable web applications, business intelligence systems, and low-level
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Cirengbasii&show_icons=true&hide_border=false&bg_color=09090B&title_color=8B5CF6&icon_color=8B5CF6&text_color=E4E4E7&border_color=27272A" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cirengbasii&layout=compact&hide_border=false&bg_color=09090B&title_color=8B5CF6&text_color=E4E4E7&border_color=27272A" />
+<img height="165" src="https://streak-stats.demolab.com/?user=Cirengbasii&background=09090B&border=27272A&stroke=27272A&ring=8B5CF6&fire=8B5CF6&currStreakNum=E4E4E7&sideNums=E4E4E7&currStreakLabel=8B5CF6&sideLabels=A1A1AA&dates=71717A" />
+
+<br />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Cirengbasii&bg_color=09090B&color=E4E4E7&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=false&custom_title=Contribution%20Graph" />
 
 </div>
