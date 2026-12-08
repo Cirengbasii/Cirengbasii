@@ -1,6 +1,6 @@
 <!-- Header Banner (Purple Waving) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:7b2cbf,100:c77dff&height=220&section=header&text=Hi%20there!%20I'm%20Arif%20Muhammad]&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20|%20AI%20Enthusiast%20|%20Systems%20Builder&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:7b2cbf,100:c77dff&height=220&section=header&text=Hi%20there!%20I'm%20Arif%20Muhammad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20|%20AI%20Enthusiast%20|%20Systems%20Builder&descAlignY=58&descSize=18" width="100%" />
 </div>
 
 <!-- Typing SVG -->
